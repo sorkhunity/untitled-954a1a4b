@@ -1,2 +1,8 @@
-# untitled-954a1a4b
-Untitled — built with Sorkh.app
+# Untitled
+
+Built with Sorkh.app Make.
+
+```
+npm install
+npm run dev
+```
